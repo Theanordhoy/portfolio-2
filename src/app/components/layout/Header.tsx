@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export function Header() {
   return (
-    <header>
+    <header className="sticky top-0 z-50 bg-primary-900/90 backdrop-blur-md">
       <nav>
         <ul className="flex gap-8 justify-end pr-6 py-2 text-xl font-semibold">
           <li>
