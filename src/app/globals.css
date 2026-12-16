@@ -6,11 +6,17 @@
 }
 
 @theme inline {
+  --color-primary-200: #b08fd0;
   --color-primary-400: #7a4a97;
   --color-primary-600: #4f2969;
+  --color-primary-700: #2b1f3b;
+  --color-primary-800: #1c1527;
   --color-primary-900: #0f0b17;
 
+  --color-accent-200: #e88ab4;
   --color-accent-500: #c65488;
+
+  --color-mint-200: #7dd3c0;
 }
 
 @theme inline {
