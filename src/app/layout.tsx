@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Quando, Open_Sans } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/app/components/layout/Header";
+import { Footer } from "@/app/components/layout/Footer";
 
 const quandoSerif = Quando({
   variable: "--font-quando-serif",
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         <Header />
         {children}
+        <Footer />
       </body>
     </html>
   );
