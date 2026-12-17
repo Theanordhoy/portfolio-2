@@ -27,14 +27,28 @@ export default function Home() {
           About me
         </h2>
         <div className="flex flex-col md:flex-row gap-10 items-center mx-auto max-w-4xl text-center mb-40 mt-10">
-          <p>
-            Hi, I’m Thea. A registered nurse transitioning into the tech field.
-            After several years in healthcare I discovered how much I enjoy
-            creating intuitive, visual and user-friendly digital experiences.
-            I’m currently learning front-end development and looking for
-            opportunities to grow my skills and contribute to meaningful
-            projects.
-          </p>
+          <div className="flex flex-col gap-4">
+            <p>
+              Hi, I’m Thea, a registered nurse transitioning into front-end
+              development. After several years in healthcare, I discovered how
+              much I enjoy creating intuitive, visual and user-friendly digital
+              experiences, so I devided to explore that passion further. I’m
+              currently studying front-end development at Noroff.
+            </p>
+            <p>
+              I enjoy working from idea to finished product, from wireframes and
+              prototypes in Figma to functional websites built with React,
+              Next.js, TypeScript and Tailwind CSS. My background in healthcare
+              shapes how I work, I’m calm under pressure, detail-oriented and I
+              genuinely care about creating solutions that make sense for real
+              people.
+            </p>
+            <p>
+              I’m looking for my first role as a front-end developer, where I
+              can keep learning and contribute to meaningful projects. When I’m
+              not coding, you’ll probably find me hiking, knitting or reading.
+            </p>
+          </div>
           <Skills />
         </div>
       </section>
