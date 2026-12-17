@@ -10,7 +10,7 @@ This is my portfolio for the Portfolio 2 course at Noroff. The homepage has thre
 
 ## Live site
 
-[View the Portfolio on Vercel](https://portfolio-2-thea-bd81.vercel.app)
+[View the Portfolio on Vercel](https://portfolio-2-alpha-seven.vercel.app)
 
 ## Built with
 
