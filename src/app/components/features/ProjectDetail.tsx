@@ -41,7 +41,7 @@ export function ProjectDetail({
       <p className="mt-2">{description}</p>
       <section className="my-4">
         <h2 className="text-lg font-semibold">Features</h2>
-        <ul className="mt-2 list-disc list-inside space-y-1">
+        <ul className="mt-2 list-disc pl-5 space-y-1">
           {features.map((feature) => (
             <li key={feature}>{feature}</li>
           ))}
